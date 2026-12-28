@@ -1,5 +1,8 @@
 # 记元 · iOS
 
+> **本仓库已搬到 [origo-money](https://github.com/miloquinn/origo-money)。** 服务端、网页和手机客户端现在都在那里维护，这里只读保留。
+> 源码在 [ios-native](https://github.com/miloquinn/origo-money/tree/main/ios-native)，点星和提问题也请到新仓库。
+
 用 iPhone 记一笔，回到电脑上对账。SwiftUI 原生客户端，支持 iOS 26 及以上，可连接官方服务或自己部署的记元服务器。
 
 [部署服务端和网页](https://github.com/miloquinn/origo-money/blob/main/SelfHost.md) · [使用教程](https://github.com/miloquinn/origo-money/blob/main/docs/guide.md) · [Android 版](https://github.com/miloquinn/origo-money-android)
